@@ -1,0 +1,8 @@
+venv/
+*.log
+*.json
+*.png
+.env
+__pycache__/
+chunks/
+
